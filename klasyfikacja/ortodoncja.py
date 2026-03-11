@@ -89,7 +89,7 @@ def main():
     mi_scores = mutual_info_classif(X, y, random_state=seed)
     mi_scores = pd.Series(mi_scores, index=X.columns).sort_values(ascending=False)
 
-    print("\n=== RANKING CECH – Mutual Information (im wyższa wartość = lepsza) ===")
+    print("\n=== RANKING CECH – Mutual Information ===")
     print(mi_scores.round(4))
 
     # Feature Importance z Random Forest
